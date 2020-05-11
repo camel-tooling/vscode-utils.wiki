@@ -1,4 +1,4 @@
-Deleting a file:
+**Deleting a file:**
 
 This example deletes a file in VS Code via internal fs api. 
 `vscode.Uri.file` is used to generate a file uri from the given string path. 
