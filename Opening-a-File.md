@@ -2,7 +2,6 @@ Opening a file in VS Code uses a Document, which you have to create (or `open` i
 
 ```
   const newFileFullPath: string = `my/file/path/to/open.txt`;
-  await kamelExe.invoke(`init "${newFileFullPath}"`);
   const textDocument = await vscode.workspace.openTextDocument(newFileFullPath);
   await vscode.window.showTextDocument(textDocument);
 ```
