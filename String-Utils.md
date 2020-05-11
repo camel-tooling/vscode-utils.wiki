@@ -1,4 +1,4 @@
-Replacing a string inside a string:
+**Replacing a string inside a string:**
 
 ```
 export function replaceAll(fullString: string, searchTerm: string, replacement: string): string {
@@ -9,7 +9,7 @@ export function replaceAll(fullString: string, searchTerm: string, replacement: 
 }
 ```
 
-Validating a string using Regular Expressions:
+**Validating a string using Regular Expressions:**
 
 ```
 export function validate(text: string): string | undefined {
@@ -21,7 +21,7 @@ export function validate(text: string): string | undefined {
 }
 ```
 
-Check if a string is undefined or empty:
+**Check if a string is undefined or empty:**
 
 ```
 export function isEmptyOrUndefined(value: string): boolean {
