@@ -4,7 +4,7 @@ class structure too and hence return an object model.
 ```
 const YAML = require('yaml');
 
-export function loadModelFromFile(file: string): any {
+export function loadYAML(file: string): any {
 	try {
 		const f = vscode.workspace.fs.readFile(vscode.Uri.file(file));
 		return YAML.parse(f);
